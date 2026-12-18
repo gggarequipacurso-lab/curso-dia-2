@@ -35,8 +35,8 @@ python -m pip freeze > requirements.txt
 | `ConnectionError`, `ProxyError` o `SSLError` al llamar al BCRP | Es la red: usa el JSON de `datos/` y avisa al formador |
 | `JSONDecodeError` con estado 200 | El código de serie no existe: el BCRP responde con una página HTML en lugar de un error HTTP |
 | `ModuleNotFoundError: tipo_cambio` | Ejecuta el script desde la carpeta donde está `tipo_cambio.py` |
-| `ModuleNotFoundError` de una librería | Kernel equivocado (Select Kernel > `.venv`) o instalada sin el `.venv` activado |
-| VS Code pide instalar `ipykernel` en «Python 3.1x» (*Running cells with … requires the ipykernel package*) | No instales nada: está usando otro Python. Pulsa el nombre del kernel (arriba a la derecha) > *Select Another Kernel* > *Python Environments* > `.venv` |
+| `ModuleNotFoundError` de una librería | Kernel equivocado (*Select Kernel* > **Curso agentes (.venv)**) o instalada sin el `.venv` activado |
+| VS Code pide instalar `ipykernel` en «Python 3.1x» (*Running cells with … requires the ipykernel package*) | No instales nada: está usando otro Python. Pulsa el nombre del kernel (arriba a la derecha) > *Select Another Kernel* > *Jupyter Kernel* > **Curso agentes (.venv)** (o *Python Environments* > `.venv`) |
 
 ## Laboratorio 1 (30 min): script de tipo de cambio con la API del BCRP
 **Objetivo:** Un script que consume una API externa, procesa la respuesta y gestiona los fallos
